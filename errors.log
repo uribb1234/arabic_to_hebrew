@@ -1,0 +1,573 @@
+2025-10-23 11:37:37,750 - INFO - Loaded Helsinki-NLP translator
+2025-10-23 11:37:40,182 - INFO - Selenium driver loaded Hugging Face page
+2025-10-23 11:37:40,182 - INFO - ExternalTranslator initialized
+2025-10-23 11:37:40,183 - INFO - No new sentences to send
+2025-10-23 11:38:10,183 - INFO - No new sentences to send
+2025-10-23 11:38:40,183 - INFO - No new sentences to send
+2025-10-23 11:39:10,184 - INFO - Sending 3 sentences to HF
+2025-10-23 11:39:10,331 - INFO - Sent to HF: يقتحون المجد الأقصى ويقدونه تقوص
+2025-10-23 11:39:13,343 - WARNING - No translation output found
+2025-10-23 11:39:13,412 - INFO - Sent to HF: أيضا في أبرز مستجداتة الضفة الغربية
+2025-10-23 11:39:16,425 - WARNING - No translation output found
+2025-10-23 11:39:16,553 - INFO - Sent to HF: يعتقل تفلين من العسوية ويغلق حاجز بيت اكسى العسكرية
+2025-10-23 11:39:19,564 - WARNING - No translation output found
+2025-10-23 11:39:49,565 - INFO - Sending 5 sentences to HF
+2025-10-23 11:39:49,675 - INFO - Sent to HF: ساعة الصباح الأولى مدينة المير
+2025-10-23 11:39:52,681 - WARNING - No translation output found
+2025-10-23 11:39:52,774 - INFO - Sent to HF: الموسم الزيتون مجموعة من المستعمرين يهجمون قاطفه الزيتون
+2025-10-23 11:39:55,787 - WARNING - No translation output found
+2025-10-23 11:39:55,929 - INFO - Sent to HF: وانتبقنا عدداً من الوصع مرين هاجموقات في الزيتون في البلدى وأجبروهم على...
+2025-10-23 11:39:58,936 - WARNING - No translation output found
+2025-10-23 11:39:59,012 - INFO - Sent to HF: تضغط في الزيتون منذ بداية هذا المسمى
+2025-10-23 11:40:02,024 - WARNING - No translation output found
+2025-10-23 11:40:02,157 - INFO - Sent to HF: بالشراكة ما بين المستوطين وقوات احتلال حيث يعمل المستوطين
+2025-10-23 11:40:05,169 - WARNING - No translation output found
+2025-10-23 11:40:35,170 - INFO - Sending 3 sentences to HF
+2025-10-23 11:40:35,296 - INFO - Sent to HF: فعال رفضة المزاهر على الفلسطيني ترك أرضه وممتركاته وحاول
+2025-10-23 11:40:38,305 - WARNING - No translation output found
+2025-10-23 11:40:38,418 - INFO - Sent to HF: يمنعونه من الدفاع عن نفسه وطبعا ما يرفق المشادة من صرقة
+2025-10-23 11:40:41,431 - WARNING - No translation output found
+2025-10-23 11:40:41,577 - INFO - Sent to HF: أيضا في أبرز مستجداتي الضفاء الغربية خلال الساعة الأخي
+2025-10-23 11:40:44,592 - WARNING - No translation output found
+2025-10-23 11:41:14,592 - INFO - Sending 3 sentences to HF
+2025-10-23 11:41:14,715 - INFO - Sent to HF: وذهب ذهر لساعات طويلة وأحيانا تصل إلى 7 أو 8 ساعات
+2025-10-23 11:41:17,727 - WARNING - No translation output found
+2025-10-23 11:41:17,822 - INFO - Sent to HF: من ترفب البصر
+2025-10-23 11:41:20,835 - WARNING - No translation output found
+2025-10-23 11:41:20,939 - INFO - Sent to HF: ننتقل مباشرة ومجددا إلى أهل نافيق طاع غز
+2025-10-23 11:41:23,955 - WARNING - No translation output found
+2025-10-23 11:41:53,956 - INFO - Sending 3 sentences to HF
+2025-10-23 11:41:54,061 - INFO - Sent to HF: في منطقة جنوبة الخط الأصفر ولكن بشرط واحد
+2025-10-23 11:41:57,077 - WARNING - No translation output found
+2025-10-23 11:41:57,231 - INFO - Sent to HF: مؤكداً أن تنفيذها باتقريباً
+2025-10-23 11:42:00,242 - WARNING - No translation output found
+2025-10-23 11:42:00,358 - INFO - Sent to HF: مع رئيس الوزراء بن يمينة نتنياههم ولكن كما ذكرنا بد الأعمار سي...
+2025-10-23 11:42:03,377 - WARNING - No translation output found
+2025-10-23 11:42:33,377 - INFO - Sending 3 sentences to HF
+2025-10-23 11:42:33,522 - INFO - Sent to HF: هذه منطقة شاغرة ولا وجود لحماس فيها هذه ليست غزة التي يعاني
+2025-10-23 11:42:36,530 - WARNING - No translation output found
+2025-10-23 11:42:36,653 - INFO - Sent to HF: تحديدا ما يحبث في ترمس عية في القرى والبلدات في نابلس في طول كرم وفي
+2025-10-23 11:42:39,669 - WARNING - No translation output found
+2025-10-23 11:42:39,789 - INFO - Sent to HF: للمستوطين بهجماتهم المشهورة على الفلسطينين
+2025-10-23 11:42:42,805 - WARNING - No translation output found
+2025-10-23 11:43:12,805 - INFO - Sending 3 sentences to HF
+2025-10-23 11:43:12,906 - INFO - Sent to HF: ونشير إلى أقرأه الكنيسة الإسرائية ومأمسة بأفرادة
+2025-10-23 11:43:15,920 - WARNING - No translation output found
+2025-10-23 11:43:16,031 - INFO - Sent to HF: فمقابل رسم السجندات هذا الإستيطان نتحدث بتفاصيلها مع الناشط
+2025-10-23 11:43:19,038 - WARNING - No translation output found
+2025-10-23 11:43:19,107 - INFO - Sent to HF: هذا الموسم برك والخير وإيضا الموسم الذي تتجمع
+2025-10-23 11:43:22,125 - WARNING - No translation output found
+2025-10-23 11:50:08,594 - INFO - Loaded Helsinki-NLP translator
+2025-10-23 11:50:10,842 - INFO - Selenium driver loaded Hugging Face page
+2025-10-23 11:50:10,842 - INFO - ExternalTranslator initialized
+2025-10-23 11:50:10,843 - INFO - No new sentences to send
+2025-10-23 11:50:40,844 - INFO - No new sentences to send
+2025-10-23 11:51:10,844 - INFO - Sending 1 sentences to HF
+2025-10-23 11:51:11,027 - INFO - Sent to HF: مباشرة عن الحكومة الإسرائية التي تدعم هؤلاء المستوطرين بشكل مباشر وما
+2025-10-23 11:51:14,048 - WARNING - No translation output found
+2025-10-23 11:51:44,048 - INFO - Sending 4 sentences to HF
+2025-10-23 11:51:44,162 - INFO - Sent to HF: نحن نؤمن بأن هذه هي الله
+2025-10-23 11:51:47,179 - WARNING - No translation output found
+2025-10-23 11:51:47,328 - INFO - Sent to HF: الاحتيلال إلى الجوال هذا كل هذه الممارسات وحصبها
+2025-10-23 11:51:50,343 - WARNING - No translation output found
+2025-10-23 11:51:50,429 - INFO - Sent to HF: محاولت دس السم في أكرارات
+2025-10-23 11:51:53,442 - WARNING - No translation output found
+2025-10-23 11:51:53,576 - INFO - Sent to HF: و لدينا إيمان قاطع بأن الفلسطيني سيعود و يعمر هذه
+2025-10-23 11:51:56,584 - WARNING - No translation output found
+2025-10-23 11:52:26,584 - INFO - Sending 5 sentences to HF
+2025-10-23 11:52:26,702 - INFO - Sent to HF: عابر لهذه الأرض ولا يكيم ولا يكون
+2025-10-23 11:52:29,716 - WARNING - No translation output found
+2025-10-23 11:52:29,850 - INFO - Sent to HF: المحاولات تجيما المساطنين وتحويلهم إلى أرعات للأغياء
+2025-10-23 11:52:32,859 - WARNING - No translation output found
+2025-10-23 11:52:33,038 - INFO - Sent to HF: كل الأشياء التي يحاول المستعمرين أن يقلدوها لك
+2025-10-23 11:52:36,049 - WARNING - No translation output found
+2025-10-23 11:52:36,154 - INFO - Sent to HF: هي هي المجموعات متطرفة من المستعمرين وهي أغلق
+2025-10-23 11:52:39,167 - WARNING - No translation output found
+2025-10-23 11:52:39,300 - INFO - Sent to HF: والاستيطان الرعوي الذي يسيطر علينا بيع المياه ويسيطر على
+2025-10-23 11:52:42,306 - WARNING - No translation output found
+2025-10-23 11:53:12,307 - INFO - Sending 4 sentences to HF
+2025-10-23 11:53:12,393 - INFO - Sent to HF: يعلم جيداً بين ما هو صاحب الأرض والصغيوني يعلم جيداً
+2025-10-23 11:53:15,408 - WARNING - No translation output found
+2025-10-23 11:53:15,534 - INFO - Sent to HF: بزيتونها وشجرها ونعيد لهذه الأرض قرامتها ولها بطرق
+2025-10-23 11:53:18,550 - WARNING - No translation output found
+2025-10-23 11:53:18,693 - INFO - Sent to HF: كل حبة زيتون على هذه الأرض وسنزلع بدل الشجرة الزيتون التي تقلق
+2025-10-23 11:53:21,704 - WARNING - No translation output found
+2025-10-23 11:53:21,780 - INFO - Sent to HF: لأصحاب الحقيقيين، لأصحاب الأرض، وصحابة
+2025-10-23 11:53:24,789 - WARNING - No translation output found
+2025-10-23 11:53:54,789 - INFO - Sending 4 sentences to HF
+2025-10-23 11:53:54,898 - INFO - Sent to HF: أو سرقض العادات والتقاليد ولكن يبقى دائما الشعب الفرسطيني هو
+2025-10-23 11:53:57,914 - WARNING - No translation output found
+2025-10-23 11:53:58,136 - INFO - Sent to HF: يوصل هؤلاء المستوطين بحماية طبعا من جيش الاحتلال تنفيذ
+2025-10-23 11:54:01,153 - WARNING - No translation output found
+2025-10-23 11:54:01,275 - INFO - Sent to HF: وإيضان ترض الفلسطنين من بيوتهم بحسب البيانات
+2025-10-23 11:54:04,291 - WARNING - No translation output found
+2025-10-23 11:54:04,411 - INFO - Sent to HF: 71 هجومن في 27 قليتنا في أضل
+2025-10-23 11:54:07,423 - WARNING - No translation output found
+2025-10-23 11:54:37,423 - INFO - Sending 3 sentences to HF
+2025-10-23 11:54:37,615 - INFO - Sent to HF: وعندما يتعلم بحامت صاعضات منذ بداية هذه الحرب عدداء المستوطرين وهو ما تساعد
+2025-10-23 11:54:40,622 - WARNING - No translation output found
+2025-10-23 11:54:40,729 - INFO - Sent to HF: أيضا اعلنت سلطات الاحتلال الاسرالي عن المصادقة النهاية عن المفتوح
+2025-10-23 11:54:43,745 - WARNING - No translation output found
+2025-10-23 11:54:43,867 - INFO - Sent to HF: ومنقصات والبدء بالبناء الإستطنية وتشمل المصادقة بناء
+2025-10-23 11:54:46,873 - WARNING - No translation output found
+2025-10-23 11:55:16,873 - INFO - Sending 3 sentences to HF
+2025-10-23 11:55:16,957 - INFO - Sent to HF: لصالح مستعمرة مع عليه أدميم في خطوة تعتبرها
+2025-10-23 11:55:19,969 - WARNING - No translation output found
+2025-10-23 11:55:20,083 - INFO - Sent to HF: الاسرائيلي هذا المشروع الذي يهدف إلى ربق مستعمرة مع عليه أدمير
+2025-10-23 11:55:23,096 - WARNING - No translation output found
+2025-10-23 11:55:23,241 - INFO - Sent to HF: يغطي المشروع مساحة نحو اثنين عشر الف دونهم تشمل اراضي
+2025-10-23 11:55:26,254 - WARNING - No translation output found
+2025-10-23 11:55:56,254 - INFO - Sending 3 sentences to HF
+2025-10-23 11:55:56,366 - INFO - Sent to HF: في المنطقة وإيضان ربط الكتال إسل الإستيطانية
+2025-10-23 11:55:59,384 - WARNING - No translation output found
+2025-10-23 11:55:59,552 - INFO - Sent to HF: ونحن نتحدث عنه في أضفاء الغربية كما ذكرنا قبل قليل ما السيطة
+2025-10-23 11:56:02,560 - WARNING - No translation output found
+2025-10-23 11:56:02,755 - INFO - Sent to HF: مناء برئيس الأمريكي الذي يزور اسرائيل حالياً
+2025-10-23 11:56:05,767 - WARNING - No translation output found
+2025-10-23 11:56:35,768 - INFO - Sending 2 sentences to HF
+2025-10-23 11:56:35,916 - INFO - Sent to HF: والمعدنية اللي بتستعملها والملابس والأحزي إلى كل العمال
+2025-10-23 11:56:38,934 - WARNING - No translation output found
+2025-10-23 11:56:39,090 - INFO - Sent to HF: أنا شايفة ماشاء الله ما حلللل النجارة والحدادة وقراجب حدهم من وين جبت عدة الكراجب؟
+2025-10-23 11:56:42,096 - WARNING - No translation output found
+2025-10-23 11:57:12,096 - INFO - Sending 3 sentences to HF
+2025-10-23 11:57:12,214 - INFO - Sent to HF: لفت انتباهي جسور البرادي ممكن نسألك من وين جبتي هم? طبعا من شركة خلد الحربة
+2025-10-23 11:57:15,229 - WARNING - No translation output found
+2025-10-23 11:57:15,365 - INFO - Sent to HF: وصلت لكل البيوت والمحلات ببداعتها الميزة
+2025-10-23 11:57:18,372 - WARNING - No translation output found
+2025-10-23 11:57:18,472 - INFO - Sent to HF: الخليل رأس الجورة قول طريق نامرة بجانب مقر التواجد
+2025-10-23 11:57:21,483 - WARNING - No translation output found
+2025-10-23 11:57:51,484 - INFO - Sending 3 sentences to HF
+2025-10-23 11:57:51,583 - INFO - Sent to HF: ستة ساتسة خمسو ستين وعحد سببين صفر تلاتي
+2025-10-23 11:57:54,595 - WARNING - No translation output found
+2025-10-23 11:57:54,679 - INFO - Sent to HF: 500 لا 1000 بكمان كيجا
+2025-10-23 11:57:57,685 - WARNING - No translation output found
+2025-10-23 11:57:57,770 - INFO - Sent to HF: سعر في سلسطين وربح سيارات وكاش وكوبونات ايستور او شهور اشتر
+2025-10-23 11:58:00,784 - WARNING - No translation output found
+2025-10-23 11:58:30,784 - INFO - Sending 1 sentences to HF
+2025-10-23 11:58:30,889 - INFO - Sent to HF: كل فرحة موجود طعب بيذكر ندلم
+2025-10-23 11:58:33,901 - WARNING - No translation output found
+2025-10-23 11:59:03,902 - INFO - No new sentences to send
+2025-10-23 11:59:33,902 - INFO - No new sentences to send
+2025-10-23 12:00:03,902 - INFO - No new sentences to send
+2025-10-23 12:00:33,903 - INFO - No new sentences to send
+2025-10-23 12:01:03,903 - INFO - No new sentences to send
+2025-10-23 12:01:33,904 - INFO - No new sentences to send
+2025-10-23 12:02:03,904 - INFO - No new sentences to send
+2025-10-23 12:02:33,904 - INFO - No new sentences to send
+2025-10-23 12:03:03,905 - INFO - No new sentences to send
+2025-10-23 12:03:33,905 - INFO - No new sentences to send
+2025-10-23 12:04:03,906 - INFO - No new sentences to send
+2025-10-23 12:04:33,906 - INFO - No new sentences to send
+2025-10-23 12:05:03,907 - INFO - No new sentences to send
+2025-10-23 12:05:33,907 - INFO - No new sentences to send
+2025-10-23 12:06:03,907 - INFO - No new sentences to send
+2025-10-23 12:06:33,908 - INFO - No new sentences to send
+2025-10-23 12:07:03,908 - INFO - No new sentences to send
+2025-10-23 12:07:33,909 - INFO - No new sentences to send
+2025-10-23 12:08:03,909 - INFO - No new sentences to send
+2025-10-23 12:08:33,909 - INFO - No new sentences to send
+2025-10-23 12:09:03,910 - INFO - No new sentences to send
+2025-10-23 12:09:33,910 - INFO - No new sentences to send
+2025-10-23 12:10:03,910 - INFO - No new sentences to send
+2025-10-23 12:10:33,911 - INFO - No new sentences to send
+2025-10-23 12:11:03,911 - INFO - No new sentences to send
+2025-10-23 12:11:33,912 - INFO - No new sentences to send
+2025-10-23 12:12:03,912 - INFO - No new sentences to send
+2025-10-23 12:12:33,912 - INFO - No new sentences to send
+2025-10-23 12:13:03,913 - INFO - No new sentences to send
+2025-10-23 12:13:33,913 - INFO - No new sentences to send
+2025-10-23 12:14:03,913 - INFO - No new sentences to send
+2025-10-23 12:14:33,914 - INFO - No new sentences to send
+2025-10-23 12:15:03,914 - INFO - No new sentences to send
+2025-10-23 12:15:33,914 - INFO - No new sentences to send
+2025-10-23 12:16:03,915 - INFO - No new sentences to send
+2025-10-23 12:16:33,915 - INFO - No new sentences to send
+2025-10-23 12:17:03,915 - INFO - No new sentences to send
+2025-10-23 12:17:33,916 - INFO - No new sentences to send
+2025-10-23 12:18:03,916 - INFO - No new sentences to send
+2025-10-23 12:18:33,916 - INFO - No new sentences to send
+2025-10-23 12:19:03,917 - INFO - No new sentences to send
+2025-10-23 12:19:33,917 - INFO - No new sentences to send
+2025-10-23 12:20:03,917 - INFO - No new sentences to send
+2025-10-23 12:20:33,918 - INFO - No new sentences to send
+2025-10-23 12:21:03,918 - INFO - No new sentences to send
+2025-10-23 12:21:33,919 - INFO - No new sentences to send
+2025-10-23 12:22:03,919 - INFO - No new sentences to send
+2025-10-23 12:22:33,919 - INFO - No new sentences to send
+2025-10-23 12:23:03,920 - INFO - No new sentences to send
+2025-10-23 12:23:33,920 - INFO - No new sentences to send
+2025-10-23 12:24:03,920 - INFO - No new sentences to send
+2025-10-23 12:24:33,921 - INFO - No new sentences to send
+2025-10-23 12:25:03,921 - INFO - No new sentences to send
+2025-10-23 12:25:33,921 - INFO - No new sentences to send
+2025-10-23 12:26:03,922 - INFO - No new sentences to send
+2025-10-23 12:26:33,922 - INFO - No new sentences to send
+2025-10-23 12:27:03,922 - INFO - No new sentences to send
+2025-10-23 12:27:33,923 - INFO - No new sentences to send
+2025-10-23 12:28:03,923 - INFO - No new sentences to send
+2025-10-23 12:28:33,923 - INFO - No new sentences to send
+2025-10-23 12:29:03,924 - INFO - No new sentences to send
+2025-10-23 12:29:33,924 - INFO - No new sentences to send
+2025-10-23 12:30:03,924 - INFO - No new sentences to send
+2025-10-23 12:30:33,925 - INFO - No new sentences to send
+2025-10-23 12:31:03,925 - INFO - No new sentences to send
+2025-10-23 12:31:33,925 - INFO - No new sentences to send
+2025-10-23 12:32:03,925 - INFO - No new sentences to send
+2025-10-23 12:32:33,926 - INFO - No new sentences to send
+2025-10-23 12:33:03,926 - INFO - No new sentences to send
+2025-10-23 12:33:33,927 - INFO - No new sentences to send
+2025-10-23 12:34:03,927 - INFO - No new sentences to send
+2025-10-23 12:34:33,927 - INFO - No new sentences to send
+2025-10-23 12:35:03,928 - INFO - No new sentences to send
+2025-10-23 12:35:33,928 - INFO - No new sentences to send
+2025-10-23 12:36:03,929 - INFO - No new sentences to send
+2025-10-23 12:36:33,929 - INFO - No new sentences to send
+2025-10-23 12:37:03,929 - INFO - No new sentences to send
+2025-10-23 12:37:33,930 - INFO - No new sentences to send
+2025-10-23 12:38:03,930 - INFO - No new sentences to send
+2025-10-23 12:38:33,930 - INFO - No new sentences to send
+2025-10-23 12:39:03,931 - INFO - No new sentences to send
+2025-10-23 12:39:33,931 - INFO - No new sentences to send
+2025-10-23 12:40:03,931 - INFO - No new sentences to send
+2025-10-23 12:40:33,932 - INFO - No new sentences to send
+2025-10-23 12:41:03,932 - INFO - No new sentences to send
+2025-10-23 12:41:33,932 - INFO - No new sentences to send
+2025-10-23 12:42:03,933 - INFO - No new sentences to send
+2025-10-23 12:42:33,933 - INFO - No new sentences to send
+2025-10-23 12:43:03,934 - INFO - No new sentences to send
+2025-10-23 12:43:33,934 - INFO - No new sentences to send
+2025-10-23 12:44:03,934 - INFO - No new sentences to send
+2025-10-23 12:44:33,935 - INFO - No new sentences to send
+2025-10-23 12:45:03,935 - INFO - No new sentences to send
+2025-10-23 12:45:33,935 - INFO - No new sentences to send
+2025-10-23 12:46:03,936 - INFO - No new sentences to send
+2025-10-23 12:46:33,936 - INFO - No new sentences to send
+2025-10-23 12:47:03,936 - INFO - No new sentences to send
+2025-10-23 12:47:33,937 - INFO - No new sentences to send
+2025-10-23 12:48:03,937 - INFO - No new sentences to send
+2025-10-23 12:48:33,937 - INFO - No new sentences to send
+2025-10-23 12:49:03,938 - INFO - No new sentences to send
+2025-10-23 12:49:33,938 - INFO - No new sentences to send
+2025-10-23 12:50:03,938 - INFO - No new sentences to send
+2025-10-23 12:50:33,939 - INFO - No new sentences to send
+2025-10-23 12:51:03,939 - INFO - No new sentences to send
+2025-10-23 12:51:33,939 - INFO - No new sentences to send
+2025-10-23 12:52:03,940 - INFO - No new sentences to send
+2025-10-23 12:52:33,940 - INFO - No new sentences to send
+2025-10-23 12:53:03,940 - INFO - No new sentences to send
+2025-10-23 12:53:33,941 - INFO - No new sentences to send
+2025-10-23 12:54:03,941 - INFO - No new sentences to send
+2025-10-23 12:54:33,941 - INFO - No new sentences to send
+2025-10-23 12:55:03,942 - INFO - No new sentences to send
+2025-10-23 12:55:33,942 - INFO - No new sentences to send
+2025-10-23 12:56:03,943 - INFO - No new sentences to send
+2025-10-23 12:56:33,943 - INFO - No new sentences to send
+2025-10-23 12:57:03,943 - INFO - No new sentences to send
+2025-10-23 12:57:33,944 - INFO - No new sentences to send
+2025-10-23 12:58:03,944 - INFO - No new sentences to send
+2025-10-23 12:58:33,944 - INFO - No new sentences to send
+2025-10-23 12:59:03,945 - INFO - No new sentences to send
+2025-10-23 12:59:33,945 - INFO - No new sentences to send
+2025-10-23 13:00:03,945 - INFO - No new sentences to send
+2025-10-23 13:00:33,946 - INFO - No new sentences to send
+2025-10-23 13:01:03,946 - INFO - No new sentences to send
+2025-10-23 13:01:33,946 - INFO - No new sentences to send
+2025-10-23 13:02:03,947 - INFO - No new sentences to send
+2025-10-23 13:02:33,947 - INFO - No new sentences to send
+2025-10-23 13:03:03,948 - INFO - No new sentences to send
+2025-10-23 13:03:33,948 - INFO - No new sentences to send
+2025-10-23 13:04:03,948 - INFO - No new sentences to send
+2025-10-23 13:04:33,949 - INFO - No new sentences to send
+2025-10-23 13:05:03,949 - INFO - No new sentences to send
+2025-10-23 13:05:33,949 - INFO - No new sentences to send
+2025-10-23 13:06:03,950 - INFO - No new sentences to send
+2025-10-23 13:06:33,950 - INFO - No new sentences to send
+2025-10-23 13:07:03,950 - INFO - No new sentences to send
+2025-10-23 13:07:33,951 - INFO - No new sentences to send
+2025-10-23 13:08:03,951 - INFO - No new sentences to send
+2025-10-23 13:08:33,952 - INFO - No new sentences to send
+2025-10-23 13:09:03,952 - INFO - No new sentences to send
+2025-10-23 13:09:33,952 - INFO - No new sentences to send
+2025-10-23 13:10:03,953 - INFO - No new sentences to send
+2025-10-23 13:10:33,953 - INFO - No new sentences to send
+2025-10-23 13:11:03,954 - INFO - No new sentences to send
+2025-10-23 13:11:33,954 - INFO - No new sentences to send
+2025-10-23 13:12:03,954 - INFO - No new sentences to send
+2025-10-23 13:12:33,955 - INFO - No new sentences to send
+2025-10-23 13:13:03,955 - INFO - No new sentences to send
+2025-10-23 13:13:33,955 - INFO - No new sentences to send
+2025-10-23 13:14:03,956 - INFO - No new sentences to send
+2025-10-23 13:14:33,956 - INFO - No new sentences to send
+2025-10-23 13:15:03,956 - INFO - No new sentences to send
+2025-10-23 13:15:33,957 - INFO - No new sentences to send
+2025-10-23 13:16:03,957 - INFO - No new sentences to send
+2025-10-23 13:16:33,957 - INFO - No new sentences to send
+2025-10-23 13:17:03,958 - INFO - No new sentences to send
+2025-10-23 13:17:33,958 - INFO - No new sentences to send
+2025-10-23 13:18:03,959 - INFO - No new sentences to send
+2025-10-23 13:18:33,959 - INFO - No new sentences to send
+2025-10-23 13:19:03,959 - INFO - No new sentences to send
+2025-10-23 13:19:33,960 - INFO - No new sentences to send
+2025-10-23 13:20:03,960 - INFO - No new sentences to send
+2025-10-23 13:20:33,960 - INFO - No new sentences to send
+2025-10-23 13:21:03,961 - INFO - No new sentences to send
+2025-10-23 13:21:33,961 - INFO - No new sentences to send
+2025-10-23 13:22:03,961 - INFO - No new sentences to send
+2025-10-23 13:22:33,962 - INFO - No new sentences to send
+2025-10-23 13:23:03,962 - INFO - No new sentences to send
+2025-10-23 13:23:33,962 - INFO - No new sentences to send
+2025-10-23 13:24:03,963 - INFO - No new sentences to send
+2025-10-23 13:24:33,963 - INFO - No new sentences to send
+2025-10-23 13:25:03,964 - INFO - No new sentences to send
+2025-10-23 13:25:33,964 - INFO - No new sentences to send
+2025-10-23 13:26:03,964 - INFO - No new sentences to send
+2025-10-23 13:26:33,965 - INFO - No new sentences to send
+2025-10-23 13:27:03,965 - INFO - No new sentences to send
+2025-10-23 13:27:33,965 - INFO - No new sentences to send
+2025-10-23 13:28:03,966 - INFO - No new sentences to send
+2025-10-23 13:28:33,966 - INFO - No new sentences to send
+2025-10-23 13:29:03,967 - INFO - No new sentences to send
+2025-10-23 13:29:33,967 - INFO - No new sentences to send
+2025-10-23 13:30:03,967 - INFO - No new sentences to send
+2025-10-23 13:30:33,968 - INFO - No new sentences to send
+2025-10-23 13:31:03,968 - INFO - No new sentences to send
+2025-10-23 13:31:33,968 - INFO - No new sentences to send
+2025-10-23 13:32:03,969 - INFO - No new sentences to send
+2025-10-23 13:32:33,969 - INFO - No new sentences to send
+2025-10-23 13:33:03,969 - INFO - No new sentences to send
+2025-10-23 13:33:33,970 - INFO - No new sentences to send
+2025-10-23 13:34:03,970 - INFO - No new sentences to send
+2025-10-23 13:34:33,971 - INFO - No new sentences to send
+2025-10-23 13:35:03,971 - INFO - No new sentences to send
+2025-10-23 13:35:33,971 - INFO - No new sentences to send
+2025-10-23 13:36:03,972 - INFO - No new sentences to send
+2025-10-23 13:36:33,972 - INFO - No new sentences to send
+2025-10-23 13:37:03,972 - INFO - No new sentences to send
+2025-10-23 13:37:33,973 - INFO - No new sentences to send
+2025-10-23 13:38:03,973 - INFO - No new sentences to send
+2025-10-23 13:38:33,973 - INFO - No new sentences to send
+2025-10-23 13:39:03,974 - INFO - No new sentences to send
+2025-10-23 13:39:33,974 - INFO - No new sentences to send
+2025-10-23 13:40:03,974 - INFO - No new sentences to send
+2025-10-23 13:40:33,975 - INFO - No new sentences to send
+2025-10-23 13:41:03,975 - INFO - No new sentences to send
+2025-10-23 13:41:33,975 - INFO - No new sentences to send
+2025-10-23 13:42:03,976 - INFO - No new sentences to send
+2025-10-23 13:42:33,976 - INFO - No new sentences to send
+2025-10-23 13:43:03,976 - INFO - No new sentences to send
+2025-10-23 13:43:33,977 - INFO - No new sentences to send
+2025-10-23 13:44:03,977 - INFO - No new sentences to send
+2025-10-23 13:44:33,977 - INFO - No new sentences to send
+2025-10-23 13:45:03,978 - INFO - No new sentences to send
+2025-10-23 13:45:33,978 - INFO - No new sentences to send
+2025-10-23 13:46:03,979 - INFO - No new sentences to send
+2025-10-23 13:46:33,979 - INFO - No new sentences to send
+2025-10-23 13:47:03,979 - INFO - No new sentences to send
+2025-10-23 14:04:12,200 - INFO - Loaded Helsinki-NLP translator
+2025-10-23 14:04:14,849 - INFO - Selenium driver loaded Hugging Face page
+2025-10-23 14:04:16,956 - INFO - Switched to iframe
+2025-10-23 14:04:16,956 - INFO - ExternalTranslator initialized
+2025-10-23 14:04:16,957 - INFO - No new sentences to send
+2025-10-23 14:04:46,958 - INFO - No new sentences to send
+2025-10-23 14:05:16,958 - INFO - No new sentences to send
+2025-10-23 14:05:46,958 - INFO - Sending 1 sentences to HF
+2025-10-23 14:05:57,239 - ERROR - Error sending sentence: Message: 
+Stacktrace:
+#0 0x57dd8524ffea <unknown>
+#1 0x57dd84ccdd06 <unknown>
+#2 0x57dd84d1fe6d <unknown>
+#3 0x57dd84d20101 <unknown>
+#4 0x57dd84d6e6b4 <unknown>
+#5 0x57dd84d45e3d <unknown>
+#6 0x57dd84d6bb3b <unknown>
+#7 0x57dd84d45be3 <unknown>
+#8 0x57dd84d122d2 <unknown>
+#9 0x57dd84d12f91 <unknown>
+#10 0x57dd852139e8 <unknown>
+#11 0x57dd8521784f <unknown>
+#12 0x57dd851faec9 <unknown>
+#13 0x57dd852183f5 <unknown>
+#14 0x57dd851e074f <unknown>
+#15 0x57dd8523ccc8 <unknown>
+#16 0x57dd8523cea3 <unknown>
+#17 0x57dd8524ef83 <unknown>
+#18 0x78dd61e9caa4 <unknown>
+#19 0x78dd61f29c6c <unknown>
+
+2025-10-23 14:06:27,239 - INFO - Sending 3 sentences to HF
+2025-10-23 14:06:37,519 - ERROR - Error sending sentence: Message: 
+Stacktrace:
+#0 0x57dd8524ffea <unknown>
+#1 0x57dd84ccdd06 <unknown>
+#2 0x57dd84d1fe6d <unknown>
+#3 0x57dd84d20101 <unknown>
+#4 0x57dd84d6e6b4 <unknown>
+#5 0x57dd84d45e3d <unknown>
+#6 0x57dd84d6bb3b <unknown>
+#7 0x57dd84d45be3 <unknown>
+#8 0x57dd84d122d2 <unknown>
+#9 0x57dd84d12f91 <unknown>
+#10 0x57dd852139e8 <unknown>
+#11 0x57dd8521784f <unknown>
+#12 0x57dd851faec9 <unknown>
+#13 0x57dd852183f5 <unknown>
+#14 0x57dd851e074f <unknown>
+#15 0x57dd8523ccc8 <unknown>
+#16 0x57dd8523cea3 <unknown>
+#17 0x57dd8524ef83 <unknown>
+#18 0x78dd61e9caa4 <unknown>
+#19 0x78dd61f29c6c <unknown>
+
+2025-10-23 14:06:47,755 - ERROR - Error sending sentence: Message: 
+Stacktrace:
+#0 0x57dd8524ffea <unknown>
+#1 0x57dd84ccdd06 <unknown>
+#2 0x57dd84d1fe6d <unknown>
+#3 0x57dd84d20101 <unknown>
+#4 0x57dd84d6e6b4 <unknown>
+#5 0x57dd84d45e3d <unknown>
+#6 0x57dd84d6bb3b <unknown>
+#7 0x57dd84d45be3 <unknown>
+#8 0x57dd84d122d2 <unknown>
+#9 0x57dd84d12f91 <unknown>
+#10 0x57dd852139e8 <unknown>
+#11 0x57dd8521784f <unknown>
+#12 0x57dd851faec9 <unknown>
+#13 0x57dd852183f5 <unknown>
+#14 0x57dd851e074f <unknown>
+#15 0x57dd8523ccc8 <unknown>
+#16 0x57dd8523cea3 <unknown>
+#17 0x57dd8524ef83 <unknown>
+#18 0x78dd61e9caa4 <unknown>
+#19 0x78dd61f29c6c <unknown>
+
+2025-10-23 14:06:57,934 - ERROR - Error sending sentence: Message: 
+Stacktrace:
+#0 0x57dd8524ffea <unknown>
+#1 0x57dd84ccdd06 <unknown>
+#2 0x57dd84d1fe6d <unknown>
+#3 0x57dd84d20101 <unknown>
+#4 0x57dd84d6e6b4 <unknown>
+#5 0x57dd84d45e3d <unknown>
+#6 0x57dd84d6bb3b <unknown>
+#7 0x57dd84d45be3 <unknown>
+#8 0x57dd84d122d2 <unknown>
+#9 0x57dd84d12f91 <unknown>
+#10 0x57dd852139e8 <unknown>
+#11 0x57dd8521784f <unknown>
+#12 0x57dd851faec9 <unknown>
+#13 0x57dd852183f5 <unknown>
+#14 0x57dd851e074f <unknown>
+#15 0x57dd8523ccc8 <unknown>
+#16 0x57dd8523cea3 <unknown>
+#17 0x57dd8524ef83 <unknown>
+#18 0x78dd61e9caa4 <unknown>
+#19 0x78dd61f29c6c <unknown>
+
+2025-10-23 14:07:27,935 - INFO - Sending 2 sentences to HF
+2025-10-23 14:07:38,140 - ERROR - Error sending sentence: Message: 
+Stacktrace:
+#0 0x57dd8524ffea <unknown>
+#1 0x57dd84ccdd06 <unknown>
+#2 0x57dd84d1fe6d <unknown>
+#3 0x57dd84d20101 <unknown>
+#4 0x57dd84d6e6b4 <unknown>
+#5 0x57dd84d45e3d <unknown>
+#6 0x57dd84d6bb3b <unknown>
+#7 0x57dd84d45be3 <unknown>
+#8 0x57dd84d122d2 <unknown>
+#9 0x57dd84d12f91 <unknown>
+#10 0x57dd852139e8 <unknown>
+#11 0x57dd8521784f <unknown>
+#12 0x57dd851faec9 <unknown>
+#13 0x57dd852183f5 <unknown>
+#14 0x57dd851e074f <unknown>
+#15 0x57dd8523ccc8 <unknown>
+#16 0x57dd8523cea3 <unknown>
+#17 0x57dd8524ef83 <unknown>
+#18 0x78dd61e9caa4 <unknown>
+#19 0x78dd61f29c6c <unknown>
+
+2025-10-23 14:07:48,353 - ERROR - Error sending sentence: Message: 
+Stacktrace:
+#0 0x57dd8524ffea <unknown>
+#1 0x57dd84ccdd06 <unknown>
+#2 0x57dd84d1fe6d <unknown>
+#3 0x57dd84d20101 <unknown>
+#4 0x57dd84d6e6b4 <unknown>
+#5 0x57dd84d45e3d <unknown>
+#6 0x57dd84d6bb3b <unknown>
+#7 0x57dd84d45be3 <unknown>
+#8 0x57dd84d122d2 <unknown>
+#9 0x57dd84d12f91 <unknown>
+#10 0x57dd852139e8 <unknown>
+#11 0x57dd8521784f <unknown>
+#12 0x57dd851faec9 <unknown>
+#13 0x57dd852183f5 <unknown>
+#14 0x57dd851e074f <unknown>
+#15 0x57dd8523ccc8 <unknown>
+#16 0x57dd8523cea3 <unknown>
+#17 0x57dd8524ef83 <unknown>
+#18 0x78dd61e9caa4 <unknown>
+#19 0x78dd61f29c6c <unknown>
+
+2025-10-23 14:08:18,353 - INFO - Sending 1 sentences to HF
+2025-10-23 14:08:28,585 - ERROR - Error sending sentence: Message: 
+Stacktrace:
+#0 0x57dd8524ffea <unknown>
+#1 0x57dd84ccdd06 <unknown>
+#2 0x57dd84d1fe6d <unknown>
+#3 0x57dd84d20101 <unknown>
+#4 0x57dd84d6e6b4 <unknown>
+#5 0x57dd84d45e3d <unknown>
+#6 0x57dd84d6bb3b <unknown>
+#7 0x57dd84d45be3 <unknown>
+#8 0x57dd84d122d2 <unknown>
+#9 0x57dd84d12f91 <unknown>
+#10 0x57dd852139e8 <unknown>
+#11 0x57dd8521784f <unknown>
+#12 0x57dd851faec9 <unknown>
+#13 0x57dd852183f5 <unknown>
+#14 0x57dd851e074f <unknown>
+#15 0x57dd8523ccc8 <unknown>
+#16 0x57dd8523cea3 <unknown>
+#17 0x57dd8524ef83 <unknown>
+#18 0x78dd61e9caa4 <unknown>
+#19 0x78dd61f29c6c <unknown>
+
+2025-10-23 14:08:58,586 - INFO - Sending 1 sentences to HF
+2025-10-23 14:09:08,847 - ERROR - Error sending sentence: Message: 
+Stacktrace:
+#0 0x57dd8524ffea <unknown>
+#1 0x57dd84ccdd06 <unknown>
+#2 0x57dd84d1fe6d <unknown>
+#3 0x57dd84d20101 <unknown>
+#4 0x57dd84d6e6b4 <unknown>
+#5 0x57dd84d45e3d <unknown>
+#6 0x57dd84d6bb3b <unknown>
+#7 0x57dd84d45be3 <unknown>
+#8 0x57dd84d122d2 <unknown>
+#9 0x57dd84d12f91 <unknown>
+#10 0x57dd852139e8 <unknown>
+#11 0x57dd8521784f <unknown>
+#12 0x57dd851faec9 <unknown>
+#13 0x57dd852183f5 <unknown>
+#14 0x57dd851e074f <unknown>
+#15 0x57dd8523ccc8 <unknown>
+#16 0x57dd8523cea3 <unknown>
+#17 0x57dd8524ef83 <unknown>
+#18 0x78dd61e9caa4 <unknown>
+#19 0x78dd61f29c6c <unknown>
+
+2025-10-23 14:09:38,848 - INFO - Sending 2 sentences to HF
+2025-10-23 14:10:38,044 - INFO - Loaded Helsinki-NLP translator
+2025-10-23 14:10:39,865 - INFO - Selenium driver loaded Hugging Face page
+2025-10-23 14:10:39,865 - INFO - ExternalTranslator initialized
+2025-10-23 14:12:12,980 - ERROR - No translation output found for sentence
+2025-10-23 14:12:16,149 - ERROR - No translation output found for sentence
+2025-10-23 14:12:19,273 - ERROR - No translation output found for sentence
+2025-10-23 14:12:52,371 - ERROR - No translation output found for sentence
+2025-10-23 14:12:55,462 - ERROR - No translation output found for sentence
+2025-10-23 14:12:58,560 - ERROR - No translation output found for sentence
+2025-10-24 09:18:06,760 - INFO - Loaded Helsinki-NLP translator
+2025-10-24 09:20:10,226 - INFO - Loaded Helsinki-NLP translator
